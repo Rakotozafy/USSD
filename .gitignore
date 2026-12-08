@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android
+local.properties
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+
+# APK / AAB
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# Clés et signatures
+*.jks
+*.keystore
+
+# Variables d'environnement
+.env
+.env.*
